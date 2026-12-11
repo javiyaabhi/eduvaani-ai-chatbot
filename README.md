@@ -1,3 +1,5 @@
+**Live Demo:** [https://eduvaani-ai.onrender.com/](https://eduvaani-ai.onrender.com/)
+
 # EduVaani AI
 
 EduVaani AI is a multilingual academic tutor for students. Ask questions in English, Hindi, or Gujarati and get explanations tailored to a selected teaching level. The responsive tutor workspace includes subject starters, conversation history, Markdown answers, code examples, and speech playback.
@@ -84,3 +86,5 @@ The repository includes a Render Blueprint in [`render.yaml`](./render.yaml). In
 **Persistence note:** The current user and conversation stores are in memory, so data can be lost when the service restarts or redeploys. MongoDB persistence is not implemented yet.
 
 The API health endpoint is `/api/health`.
+
+## Author
