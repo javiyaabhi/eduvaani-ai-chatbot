@@ -88,3 +88,5 @@ The repository includes a Render Blueprint in [`render.yaml`](./render.yaml). In
 The API health endpoint is `/api/health`.
 
 ## Author
+
+**Abhi Javiya** — [LinkedIn](https://www.linkedin.com/in/abhi-javiya-4610b7270/) · [GitHub](https://github.com/javiyaabhi) · [LeetCode](https://leetcode.com/u/abhijaviya/)
